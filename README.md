@@ -1,2 +1,2 @@
 # Weather-Website
-A simple weather website 
+A simple weather website with html and js
